@@ -263,7 +263,7 @@ body.started .credit { opacity: .9; }
         canvas.height = Math.round(H * dpr);
         const top = W < 520 ? 78 : 100, bottom = 124; // room for title above, buttons + credit below
         const areaH = Math.max(150, H - top - bottom);
-        unit = Math.min((W * 0.9) / 34, areaH / 31);
+        unit = Math.min((W * 0.82) / 34, (areaH * 0.92) / 31); // slightly smaller so it always fits
         cx = W / 2;
         cy = top + areaH / 2;
     }
