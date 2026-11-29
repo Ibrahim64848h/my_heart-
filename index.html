@@ -89,7 +89,7 @@ body.started .credit { opacity: .9; }
 </head>
 <body>
   <canvas id="stage" aria-label="A heart made of the words I love you in many languages"></canvas>
-  <div id="intro"><h1 class="big">دوسي</h1><span class="dot">♥</span></div>
+  <div id="intro"><h1 class="big">دوسي نغنوشتي</h1><span class="dot">♥</span></div>
   <h1 class="title">Love in every language</h1>
   <div id="label"></div>
   <div class="credit">@by Ibrahim</div>
@@ -406,29 +406,6 @@ body.started .credit { opacity: .9; }
             ctx.fillRect(x - unit * 2, y - unit * 2, unit * 4, unit * 4);
         }
     }
-    /** "Naghnousha" fades in at the heart's centre as the drawing finishes. */
-    function drawName(elapsed, pulse) {
-        const a = clamp((elapsed - 8) / 2, 0, 1);
-        if (a <= 0)
-            return;
-        const size = unit * 1.6 * (1 + (pulse - 1) * 0.6);
-        const y = cy - unit * 0.6;
-        const bg = ctx.createRadialGradient(cx, y, 0, cx, y, unit * 5.5);
-        bg.addColorStop(0, `rgba(16,6,32,${0.6 * a})`);
-        bg.addColorStop(1, 'rgba(16,6,32,0)');
-        ctx.fillStyle = bg;
-        ctx.fillRect(cx - unit * 6, y - unit * 6, unit * 12, unit * 12);
-        ctx.save();
-        ctx.font = `italic 600 ${size}px "Cormorant Garamond", Georgia, serif`;
-        ctx.textAlign = 'center';
-        ctx.textBaseline = 'middle';
-        ctx.globalAlpha = a;
-        ctx.shadowColor = 'rgba(255,77,148,0.9)';
-        ctx.shadowBlur = 16;
-        ctx.fillStyle = '#fff0f7';
-        ctx.fillText('Naghnousha', cx, y);
-        ctx.restore();
-    }
     function render(now) {
         const t = now / 1000;
         const elapsed = started ? (now - introStart) / 1000 : -1;
@@ -485,7 +462,6 @@ body.started .credit { opacity: .9; }
                 drawWord(w, x, y, rot, (1 + lit * 0.45 + tw * 0.25) * back, color, Math.max(lit, tw, (1 - p) * 0.8), 'rgba(255,140,190,0.95)');
         }
         drawSparks(elapsed, pulse);
-        drawName(elapsed, pulse);
         // Highlighted word: white, bigger, glowing — drawn last so it sits on top
         if (hovered && pointer.active) {
             drawWord(hovered, hovered.px, hovered.py, 0, 1.8, '#ffffff', 1, 'rgba(255,255,255,0.9)');
