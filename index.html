@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>شجرة نغنوش</title>
+<meta name="claude:search" content="Interactive pink glowing Christmas tree for mobile with Arabic endearments on its leaves. Tap the tree to reveal an envelope, open it and flip through three love letters with arrows. Dreamy neon pink look, a Valentine or Christmas love card.">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;800&family=Lalezar&display=swap" rel="stylesheet">
+<style>
+:root{--bg1:#2a0a24;--bg2:#12040f;--pink:#ff7ab8;--pink2:#ff9ed0;--soft:#ffd6ea;--glow:rgba(255,105,180,.65);--paper:#fff3f8;--ink:#6b1d47;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg1:#2a0a24;--bg2:#12040f}}
+:root[data-theme="dark"]{--bg1:#2a0a24;--bg2:#12040f}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{height:100%;margin:0}
+body{background:radial-gradient(ellipse at 50% 20%,var(--bg1),var(--bg2) 70%);color:var(--soft);font-family:'Aref Ruqaa','Noto Naskh Arabic',Tahoma,serif;overflow:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center;position:relative}
+#fx{position:fixed;inset:0;pointer-events:none;z-index:1}
+.stage{position:relative;z-index:2;width:100%;max-width:440px;display:flex;flex-direction:column;align-items:center;padding:8px 10px}
+svg.tree{width:100%;max-height:68vh;cursor:pointer;filter:drop-shadow(0 0 22px var(--glow));animation:sway 5s ease-in-out infinite;touch-action:manipulation}
+@keyframes sway{50%{transform:scale(1.015)}}
+svg.tree.burst{animation:pop .7s ease}
+@keyframes pop{30%{transform:scale(1.07);filter:drop-shadow(0 0 45px #fff)}100%{transform:scale(1)}}
+.tl{font-family:'Cairo','Tajawal',Tahoma,sans-serif;font-weight:800;fill:#fff;paint-order:stroke;stroke:#7d0f43;stroke-width:4.5px;stroke-linejoin:round;text-anchor:middle}
+.bulb{animation:tw 1.8s ease-in-out infinite}
+@keyframes tw{0%,100%{opacity:.25}50%{opacity:1}}
+.hint{font-family:'Lalezar','Aref Ruqaa',serif;font-size:26px;color:var(--pink2);text-shadow:0 0 8px var(--pink),0 0 22px var(--glow);margin-top:2px;animation:pulse 1.8s ease-in-out infinite;text-align:center}
+@keyframes pulse{50%{transform:scale(1.07);opacity:.8}}
+.hint.gone{display:none}
+/* envelope */
+#envWrap{position:fixed;inset:0;z-index:5;display:none;align-items:center;justify-content:center;flex-direction:column;background:rgba(18,4,15,.72);backdrop-filter:blur(4px)}
+#envWrap.show{display:flex;animation:fade .6s}
+@keyframes fade{from{opacity:0}}
+.env{position:relative;width:230px;height:150px;background:linear-gradient(160deg,#ff9ed0,#e8559a);border-radius:10px;box-shadow:0 0 30px var(--glow),0 12px 30px rgba(0,0,0,.5);cursor:pointer;animation:rise 1s cubic-bezier(.2,1.2,.4,1),float 3s 1s ease-in-out infinite}
+@keyframes rise{from{transform:translateY(160px) scale(.3);opacity:0}}
+@keyframes float{50%{transform:translateY(-10px)}}
+.env:before{content:"";position:absolute;inset:0;border-radius:10px;background:linear-gradient(135deg,transparent 49%,rgba(0,0,0,.12) 50%) left/50% 100% no-repeat,linear-gradient(225deg,transparent 49%,rgba(0,0,0,.12) 50%) right/50% 100% no-repeat}
+.flap{position:absolute;top:0;left:0;right:0;height:80px;background:linear-gradient(#ff7ab8,#f06aa8);clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform .7s}
+.env.open .flap{transform:rotateX(180deg)}
+.seal{position:absolute;left:50%;top:62px;transform:translateX(-50%);font-size:34px;filter:drop-shadow(0 0 8px #fff);z-index:2;transition:opacity .4s}
+.env.open .seal{opacity:0}
+.envTxt{margin-top:34px;font-family:'Lalezar','Aref Ruqaa',serif;font-size:24px;color:var(--soft);text-shadow:0 0 12px var(--pink);animation:pulse 1.8s infinite}
+/* letter */
+#letter{position:fixed;inset:0;z-index:6;display:none;align-items:center;justify-content:center;padding:calc(14px + env(safe-area-inset-top,0px)) 14px calc(14px + env(safe-area-inset-bottom,0px));background:rgba(18,4,15,.8);backdrop-filter:blur(5px)}
+#letter.show{display:flex;animation:fade .5s}
+.card{width:100%;max-width:440px;max-height:100%;display:flex;flex-direction:column;background:linear-gradient(170deg,var(--paper),#ffe0ef);color:var(--ink);border-radius:22px;box-shadow:0 0 40px var(--glow),0 0 0 3px rgba(255,122,184,.6) inset;overflow:hidden;animation:unfold .8s cubic-bezier(.2,1.1,.4,1)}
+@keyframes unfold{from{transform:translateY(80px) scale(.6) rotateX(60deg);opacity:0}}
+.cardhead{text-align:center;font-family:'Lalezar',serif;font-size:22px;padding:14px 10px 4px;color:#c2257a}
+.body{overflow-y:auto;padding:6px 22px 14px;font-family:'Cairo','Tajawal',Tahoma,sans-serif;font-weight:600;font-size:17px;line-height:2.1;text-align:right;-webkit-overflow-scrolling:touch}
+.body p{margin:0;animation:fade .7s}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:10px 16px 14px;border-top:1px dashed rgba(194,37,122,.35)}
+.nav button{border:0;width:50px;height:50px;border-radius:50%;font-size:24px;color:#fff;background:linear-gradient(135deg,#ff7ab8,#e0407f);box-shadow:0 0 16px var(--glow);cursor:pointer}
+.nav button:disabled{opacity:.25;box-shadow:none}
+.dots{display:flex;gap:8px}.dots i{width:9px;height:9px;border-radius:50%;background:#f3b3d2}.dots i.on{background:#e0407f;box-shadow:0 0 8px #e0407f}
+.close{position:absolute;top:calc(14px + env(safe-area-inset-top,0px));left:18px;z-index:7;border:0;background:none;color:var(--soft);font-size:28px;display:none}
+#letter.show~.close{display:block}
+</style>
+</head>
+<body>
+<canvas id="fx"></canvas>
+<div class="stage">
+<svg class="tree" id="tree" viewBox="0 0 360 520" aria-label="شجرة نغنوش">
+<defs>
+<linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffb3d9"/><stop offset="1" stop-color="#e8559a"/></linearGradient>
+<linearGradient id="g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff9ed0"/><stop offset="1" stop-color="#d63d86"/></linearGradient>
+<linearGradient id="g3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff86c2"/><stop offset="1" stop-color="#c22c78"/></linearGradient>
+<radialGradient id="st"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#ffd0e8"/></radialGradient>
+</defs>
+<rect x="156" y="430" width="48" height="50" rx="6" fill="#8a3a5f"/>
+<polygon points="180,150 20,440 340,440" fill="url(#g3)"/>
+<polygon points="180,95 45,320 315,320" fill="url(#g2)"/>
+<polygon points="180,38 80,200 280,200" fill="url(#g1)"/>
+<polygon points="180,6 190,28 213,29 195,43 201,66 180,53 159,66 165,43 147,29 170,28" fill="url(#st)" style="filter:drop-shadow(0 0 10px #fff)"/>
+<g class="tl">
+<text x="180" y="112" font-size="18">نغنوشتي</text>
+<text x="180" y="150" font-size="14">نغنوش ✦ نغانيش</text>
+<text x="180" y="190" font-size="16">حبيبتي ✦ روحي</text>
+<text x="180" y="230" font-size="16">عمري ✦ نور مالتي</text>
+<text x="180" y="270" font-size="16">عيني ✦ ونضر عيني</text>
+<text x="180" y="312" font-size="17">شرياني الابهر</text>
+<text x="180" y="360" font-size="16">يا احلى انسانة</text>
+<text x="180" y="395" font-size="16">بهل دنيا ♥</text>
+</g>
+<g id="bulbs"></g>
+</svg>
+<div class="hint" id="hint">دوسي على شجرة نغنوش</div>
+</div>
+
+<div id="envWrap"><div class="env" id="env"><div class="flap"></div><div class="seal">💌</div></div><div class="envTxt">دوسي على الظرف</div></div>
+
+<div id="letter"><div class="card">
+<div class="cardhead">♥ الج نغنوشتي ♥</div>
+<div class="body" id="body"></div>
+<div class="nav"><button id="next" aria-label="التالي">→</button><div class="dots" id="dots"></div><button id="prev" aria-label="السابق">←</button></div>
+</div></div>
+<button class="close" id="close" aria-label="إغلاق">✕</button>
+
+<script>
+const pages=[
+"نور حبيبتي اني ميهون عليه زعلج ولا كلشي يصيرلج بهل دنيا من يوم عرفتج اني صح اخاف عليج بس كل يوم يزيد تعلقي بيج انتي انسانة خليتي حياتي احلى حتة لو وجودج قليل شوفتج وحدها ترد روحي والف روح الية \n\nنور كل يوم يزيد تعلقي بيج يزيد شوقي الج مدا اكدر اشوفج هيج كتلج بوقتها حسيت روحي تريد تطلع كل يوم اتمنى احجي بوجهج سولفيلي كلشي بداخلج نور مو متعرفين انتي روحي نور انتي اروحلج فدوة اني هلي دموعج اذا رخصية تنزل عدهم اني عندي اغلى شي بهل دنيا نور اعرف وضعج اعرف تفكيرج اعرف قيود عليج نور اذا تحجين وضعج شوية كتمان كلة يروح ابجي وآلله حتة لو تبجين وتسولفيلي بس لا يبقة شي بكلبج اسم الله عليج لو شما جان خبر اني ارتاح اكثر من اعرف الي صير حولج ارتاح حتة خبر مو حلو ",
+"اخليج بكلبي بس تعالي احتويج اضمج احاجيج لو شلون مجان افضفض الج تفضفضين الي نور لا تخلين شي بخاطر كوليلي اسوية اهم شي شي يفرحج ماريد شي يقهرج لا تنامين انتي باچية والله مدا ارتاح اشوفج هيج اذا مأذيج اعتذرلج بنيتي كلش اعتذرلج وجودج وحدة بالنسبة الي دنيا ومابيها ",
+"حبيبتي ربي يحفظج ويخور عنج كل ضيق ودموع كلهن ويحفظج الي نور برهوم يمج والله لو بنص ليل كوليلي تعبانة احجيلي لو بنص ليل عجبج شسوين راح تلكيني كاعد اسمعج مراح اقاطعج راح اكونلج سند بظهرج اسمع كل كلامج شما جان احبه كلة واني اريد اشوف اصابعج تسولف وتكتب نضل تكتم هيج ربي يدومج الي اعتقد حبيت اسوي هل شي بسيط واوصل هل رسالة لان متهونلي اشوف وضعج يوم عن يوم اسوء على اقل اكو انسان يخفف عليج هل شي فدوة اروحلج من صحتي صحتج احبج هواية ولا تشيلين هم شي اني وياج مستحيل اعوفج لو شيصير...."
+];
+const $=id=>document.getElementById(id);
+let idx=0;
+/* tree bulbs */
+const bulbs=[[180,70],[150,110],[212,120],[120,150],[240,160],[100,200],[262,205],[145,240],[220,250],[75,290],[290,300],[130,330],[230,340],[60,380],[300,385],[110,420],[250,425],[180,425]];
+bulbs.forEach((b,i)=>{const c=document.createElementNS('http://www.w3.org/2000/svg','circle');c.setAttribute('cx',b[0]);c.setAttribute('cy',b[1]);c.setAttribute('r',4.5);c.setAttribute('fill',['#fff','#ffe36e','#9ee7ff','#ffd0e8'][i%4]);c.setAttribute('class','bulb');c.style.animationDelay=(i*.23)+'s';c.style.filter='drop-shadow(0 0 5px #fff)';$('bulbs').appendChild(c)});
+/* particles */
+const cv=$('fx'),cx=cv.getContext('2d');let W,H,ps=[];
+function rs(){W=cv.width=innerWidth;H=cv.height=innerHeight}rs();addEventListener('resize',rs);
+function add(x,y,burst){const a=Math.random()*6.28,s=burst?2+Math.random()*5:0;ps.push({x,y,vx:burst?Math.cos(a)*s:(Math.random()-.5)*.6,vy:burst?Math.sin(a)*s-2:.4+Math.random()*1.1,r:burst?5+Math.random()*9:2+Math.random()*3,h:Math.random()<.4,l:1,b:burst})}
+function loop(){cx.clearRect(0,0,W,H);if(Math.random()<.35)add(Math.random()*W,-10,false);
+ps=ps.filter(p=>p.l>0&&p.y<H+20);
+for(const p of ps){p.x+=p.vx;p.y+=p.vy;if(p.b){p.vy+=.12;p.l-=.014}
+cx.globalAlpha=Math.max(p.l,0)*.85;cx.shadowBlur=12;cx.shadowColor='#ff5fa8';cx.fillStyle=p.b||p.h?'#ff8cc6':'#fff';
+if(p.h||p.b){cx.font=(p.r*2)+'px serif';cx.fillText('♥',p.x,p.y)}else{cx.beginPath();cx.arc(p.x,p.y,p.r/1.6,0,6.28);cx.fill()}}
+requestAnimationFrame(loop)}loop();
+function burst(x,y,n){for(let i=0;i<n;i++)add(x,y,true)}
+/* flow */
+$('tree').addEventListener('click',e=>{
+ const t=$('tree');t.classList.remove('burst');void t.offsetWidth;t.classList.add('burst');
+ const r=t.getBoundingClientRect();burst(r.left+r.width/2,r.top+r.height*.4,70);
+ $('hint').classList.add('gone');
+ setTimeout(()=>$('envWrap').classList.add('show'),650);
+});
+$('env').addEventListener('click',e=>{
+ $('env').classList.add('open');const r=$('env').getBoundingClientRect();burst(r.left+r.width/2,r.top+60,60);
+ setTimeout(()=>{$('envWrap').classList.remove('show');$('letter').classList.add('show');$('close').style.display='block';show(0)},900);
+});
+function show(i){idx=i;const b=$('body');b.innerHTML='';
+ pages[i].trim().split(/\n\n/).forEach(t=>{const p=document.createElement('p');p.textContent=t;p.style.marginBottom='14px';b.appendChild(p)});
+ b.scrollTop=0;$('prev').disabled=i===0;$('next').disabled=i===pages.length-1;
+ $('dots').innerHTML=pages.map((_,k)=>'<i class="'+(k===i?'on':'')+'"></i>').join('')}
+$('next').onclick=()=>{if(idx<pages.length-1){show(idx+1);burst(W/2,H/2,25)}};
+$('prev').onclick=()=>{if(idx>0)show(idx-1)};
+$('close').onclick=()=>{$('letter').classList.remove('show');$('close').style.display='none';$('env').classList.remove('open');$('hint').classList.remove('gone')};
+</script>
+</body>
+</html>
