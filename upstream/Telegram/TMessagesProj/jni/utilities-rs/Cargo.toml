@@ -1,0 +1,28 @@
+[package]
+name = "trutilities"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.96"
+license = "GPL-2.0-or-later"
+publish = false
+description = "Rust implementation of Telegram Android's native Utilities (AES modes, PBKDF2, directory and readlink JNI)"
+
+[workspace]
+
+[lib]
+name = "trutilities"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[dependencies]
+aes = { version = "=0.8.4", features = ["zeroize"] }
+pbkdf2 = { version = "=0.12.2", default-features = false, features = ["hmac"] }
+sha2 = "=0.10.9"
+jni-sys = "=0.3.1"
+libc = "=0.2.192"
+
+[profile.release]
+opt-level = 3
+codegen-units = 1
+lto = "fat"
+panic = "abort"
+strip = "debuginfo"
