@@ -1,0 +1,523 @@
+[
+ {
+  "path": "TMessagesProj/jni/tlottie",
+  "sha": "59164037c284f877c75b9b791d2cdd098b4352a9",
+  "files": 105,
+  "ext": {
+   ".rs": 68,
+   "(none)": 4,
+   ".toml": 4,
+   ".wasm": 4,
+   ".gradle": 3,
+   ".sh": 3,
+   ".lock": 2,
+   ".java": 2,
+   ".py": 2,
+   ".properties": 2,
+   ".mjs": 2,
+   ".md": 1
+  }
+ },
+ {
+  "path": "TMessagesProj/jni/third_party/libvpx",
+  "sha": "6df3ec34557879fff673706f4a1d9fbd0f3a6f0e",
+  "files": 1258,
+  "ext": {
+   ".c": 522,
+   ".h": 362,
+   ".cc": 167,
+   ".asm": 68,
+   ".sh": 27,
+   "(none)": 25,
+   ".mk": 23,
+   ".py": 16,
+   ".txt": 9,
+   ".pde": 9,
+   ".pl": 8,
+   ".dox": 5
+  }
+ },
+ {
+  "path": "TMessagesProj/jni/third_party/dav1d",
+  "sha": "6c7bee685677fd997a431302be4fea8ea4017606",
+  "files": 367,
+  "ext": {
+   ".h": 118,
+   ".c": 86,
+   ".s": 67,
+   ".asm": 49,
+   ".meson": 18,
+   ".build": 9,
+   "(none)": 4,
+   ".in": 4,
+   ".md": 3,
+   ".yml": 1,
+   ".png": 1,
+   ".svg": 1
+  }
+ },
+ {
+  "path": "TMessagesProj/jni/third_party/ffmpeg",
+  "sha": "74e4393595cf2b5857f0da925c4e0dd74ea306e5",
+  "files": 11051,
+  "ext": {
+   "(none)": 5324,
+   ".c": 3484,
+   ".h": 1261,
+   ".s": 235,
+   ".asm": 188,
+   ".mak": 124,
+   ".glsl": 69,
+   ".texi": 48,
+   ".1": 25,
+   ".txt": 23,
+   ".2": 15,
+   ".4": 15
+  }
+ },
+ {
+  "path": "TMessagesProj_Modules/jlatexmath",
+  "sha": "7f5bf74af829081093b01155dbdd85acd2ee7c90",
+  "files": 451,
+  "ext": {
+   ".java": 216,
+   ".xml": 95,
+   ".ttf": 46,
+   ".png": 29,
+   "(none)": 22,
+   ".properties": 7,
+   ".gradle": 6,
+   ".md": 4,
+   ".pdf": 4,
+   ".txt": 3,
+   ".vcxproj": 2,
+   ".filters": 2
+  }
+ },
+ {
+  "path": "TMessagesProj/jni/third_party/xiph/ogg",
+  "sha": "be05b13e98b048f0b5a0f5fa8ce514d56db5f822",
+  "files": 125,
+  "ext": {
+   ".html": 72,
+   ".png": 8,
+   ".am": 6,
+   ".yml": 5,
+   "(none)": 5,
+   ".txt": 5,
+   ".in": 5,
+   ".svg": 3,
+   ".h": 3,
+   ".c": 2,
+   ".md": 1,
+   ".sh": 1
+  }
+ },
+ {
+  "path": "TMessagesProj/jni/third_party/xiph/opusfile",
+  "sha": "a55c164e9891a9326188b7d4d216ec9a88373739",
+  "files": 50,
+  "ext": {
+   "(none)": 11,
+   ".c": 9,
+   ".in": 5,
+   ".h": 4,
+   ".yml": 3,
+   ".md": 3,
+   ".sh": 3,
+   ".vcxproj": 3,
+   ".filters": 3,
+   ".am": 1,
+   ".ac": 1,
+   ".svg": 1
+  }
+ },
+ {
+  "path": "TMessagesProj/jni/third_party/xiph/opus",
+  "sha": "22244de5a79bd1d6d623c32e72bf1954b56235be",
+  "files": 755,
+  "ext": {
+   ".c": 261,
+   ".py": 216,
+   ".h": 141,
+   ".sh": 23,
+   ".txt": 13,
+   "(none)": 11,
+   ".yml": 11,
+   ".build": 11,
+   ".md": 11,
+   ".mk": 8,
+   ".cmake": 7,
+   ".in": 6
+  }
+ },
+ {
+  "path": "TMessagesProj/jni/third_party/libyuv",
+  "sha": "1e2e3a35993609da1d89ac170b907719d555f4b3",
+  "files": 199,
+  "ext": {
+   ".cc": 84,
+   ".h": 28,
+   "(none)": 16,
+   ".txt": 13,
+   ".md": 10,
+   ".cfg": 7,
+   ".py": 6,
+   ".jpg": 5,
+   ".mk": 4,
+   ".gni": 4,
+   ".sh": 3,
+   ".bazel": 2
+  }
+ },
+ {
+  "path": "TMessagesProj/jni/third_party/openh264",
+  "sha": "1bca62311e447fd9c39fc93de2c4b96cd5ce971c",
+  "files": 742,
+  "ext": {
+   ".h": 162,
+   ".cpp": 148,
+   ".264": 50,
+   ".mk": 39,
+   ".s": 36,
+   ".png": 31,
+   "(none)": 30,
+   ".c": 29,
+   ".sh": 25,
+   ".asm": 24,
+   ".build": 18,
+   ".xml": 17
+  }
+ },
+ {
+  "path": "TMessagesProj/jni/third_party/boringssl",
+  "sha": "3dc4b63808921e914a3fb1fa61869abc3938781b",
+  "files": 8716,
+  "ext": {
+   "(none)": 3996,
+   ".pem": 763,
+   ".cc": 745,
+   ".crt": 413,
+   ".json": 366,
+   ".txt": 331,
+   ".h": 310,
+   ".key": 233,
+   ".test": 197,
+   ".crl": 173,
+   ".go": 165,
+   ".s": 154
+  }
+ },
+ {
+  "path": "TMessagesProj/jni/td",
+  "sha": "022d60202e446ad1287b9fb68e687c8a0760788b",
+  "files": 1662,
+  "ext": {
+   ".h": 770,
+   ".cpp": 627,
+   ".hpp": 124,
+   ".txt": 19,
+   "(none)": 16,
+   ".md": 15,
+   ".sh": 13,
+   ".cmake": 10,
+   ".png": 7,
+   ".php": 6,
+   ".js": 6,
+   ".c": 5
+  }
+ },
+ {
+  "path": "TMessagesProj_Modules/media",
+  "sha": "393837e1b6f2591d0fa943c176fefeb5952955ad",
+  "files": 6799,
+  "ext": {
+   ".java": 2578,
+   ".dump": 1828,
+   ".xml": 807,
+   ".png": 360,
+   ".kt": 266,
+   "(none)": 193,
+   ".mp4": 179,
+   ".kts": 72,
+   ".md": 71,
+   ".m4s": 44,
+   ".ts": 39,
+   ".properties": 36
+  }
+ },
+ {
+  "path": "TMessagesProj/jni/third_party/absl",
+  "sha": "d9b93ccc244c39cb02fc9a3413dbeeed0ac95e70",
+  "files": 1612,
+  "ext": {
+   "(none)": 604,
+   ".cc": 492,
+   ".h": 386,
+   ".bazel": 30,
+   ".txt": 24,
+   ".inc": 24,
+   ".sh": 15,
+   ".md": 7,
+   ".py": 6,
+   ".yml": 5,
+   ".cmake": 5,
+   ".tab": 3
+  }
+ },
+ {
+  "path": "TMessagesProj/jni/tgcalls",
+  "sha": "acbf59f0b6108af3afff0d64c7125ac25a27884a",
+  "files": 866,
+  "ext": {
+   ".json": 385,
+   ".h": 174,
+   ".cpp": 142,
+   ".mp4": 60,
+   ".mm": 38,
+   ".go": 25,
+   ".sh": 10,
+   "(none)": 6,
+   ".md": 6,
+   ".m": 4,
+   ".py": 4,
+   ".plist": 2
+  }
+ },
+ {
+  "path": "TMessagesProj/jni/wallet-engine",
+  "sha": "5c65e47cb8d68727c20d89382d0bc51292486b9a",
+  "files": 745,
+  "ext": {
+   ".rs": 285,
+   ".cpp": 71,
+   ".ts": 59,
+   ".hpp": 44,
+   ".toml": 33,
+   ".code": 28,
+   ".md": 25,
+   ".swift": 25,
+   ".png": 22,
+   ".tsx": 21,
+   ".json": 18,
+   "(none)": 17
+  }
+ },
+ {
+  "path": "TMessagesProj/jni/third_party/boost-regex",
+  "sha": "4cbcd3078e6ae10d05124379623a1bf03fcb9350",
+  "files": 395,
+  "ext": {
+   ".hpp": 117,
+   ".html": 94,
+   ".cpp": 91,
+   ".qbk": 54,
+   ".mak": 14,
+   ".txt": 9,
+   ".v2": 8,
+   "(none)": 2,
+   ".c": 2,
+   ".yml": 1,
+   ".md": 1,
+   ".h": 1
+  }
+ },
+ {
+  "path": "TMessagesProj/jni/third_party/libprisma",
+  "sha": "94640c63c20eacdf70e37e23198d9ab53c802ebd",
+  "files": 34,
+  "ext": {
+   ".js": 10,
+   ".cpp": 6,
+   ".h": 5,
+   "(none)": 3,
+   ".yml": 3,
+   ".txt": 2,
+   ".json": 2,
+   ".md": 1,
+   ".dat": 1,
+   ".java": 1
+  }
+ },
+ {
+  "path": "TMessagesProj/jni/tinylid",
+  "sha": "5fea3f090665ecec763589a5b1c5af43595e3e6d",
+  "files": 11,
+  "ext": {
+   ".rs": 5,
+   "(none)": 1,
+   ".lock": 1,
+   ".toml": 1,
+   ".md": 1,
+   ".h": 1,
+   ".gz": 1
+  }
+ },
+ {
+  "path": "TMessagesProj/jni/twidget/widget-sandbox",
+  "sha": "e4601ae1873e5421d46eb4020124241531460adf",
+  "files": 1706,
+  "ext": {
+   ".html": 665,
+   ".png": 183,
+   ".ts": 156,
+   ".h": 126,
+   ".swift": 102,
+   ".cpp": 96,
+   ".md": 72,
+   ".rs": 58,
+   ".kt": 56,
+   ".json": 43,
+   ".toml": 17,
+   ".js": 17
+  }
+ },
+ {
+  "path": "TMessagesProj/jni/twidget/twidget",
+  "sha": "fc24c4ebaf8cbdf4ffb4efa9b5ef2fbe504c11f4",
+  "files": 2344,
+  "ext": {
+   ".svg": 1459,
+   ".rs": 225,
+   ".swift": 161,
+   ".h": 158,
+   ".cpp": 140,
+   ".mm": 54,
+   ".toml": 25,
+   ".md": 15,
+   ".twrec": 14,
+   ".chat": 13,
+   ".java": 13,
+   ".c": 11
+  }
+ },
+ {
+  "path": "TMessagesProj/jni/tinyasr",
+  "sha": "70dc7786290e6481693242ab9f296b6e446576e1",
+  "files": 47,
+  "ext": {
+   ".rs": 17,
+   ".gz": 16,
+   ".wasm": 5,
+   "(none)": 2,
+   ".toml": 2,
+   ".md": 1,
+   ".h": 1,
+   ".sh": 1,
+   ".html": 1,
+   ".js": 1
+  }
+ },
+ {
+  "path": "TMessagesProj/jni/twidget/nova-safe",
+  "sha": "a0d05eaabffd719627c9e7304604d60af04acb32",
+  "files": 903,
+  "ext": {
+   ".rs": 700,
+   ".js": 45,
+   ".md": 41,
+   ".toml": 38,
+   "(none)": 38,
+   ".py": 12,
+   ".stderr": 8,
+   ".sh": 6,
+   ".json": 5,
+   ".yml": 2,
+   ".c": 2,
+   ".txt": 2
+  }
+ },
+ {
+  "path": "TMessagesProj/jni/voip/webrtc",
+  "sha": "f52456fd658c01de0551d23a44ebfffe0f35c128",
+  "files": 7673,
+  "ext": {
+   ".cc": 3020,
+   ".h": 2557,
+   ".sha1": 416,
+   "(none)": 287,
+   ".java": 265,
+   ".gn": 169,
+   ".mm": 164,
+   ".md": 115,
+   ".py": 79,
+   ".sdp": 73,
+   ".rtcp": 67,
+   ".m": 63
+  }
+ },
+ {
+  "path": "TMessagesProj/jni/third_party/libsrtp",
+  "sha": "cd5d177bf1fde755ddb4c7f0d9ff7693f8b49e5e",
+  "files": 75,
+  "ext": {
+   ".h": 30,
+   ".c": 30,
+   "(none)": 5,
+   ".sh": 3,
+   ".gn": 1,
+   ".chromium": 1,
+   ".md": 1,
+   ".settings": 1,
+   ".in": 1,
+   ".gni": 1,
+   ".txt": 1
+  }
+ },
+ {
+  "path": "TMessagesProj/jni/third_party/sframe",
+  "sha": "6a37f061f4eda0c6594c91ecf99b5ff498c8c124",
+  "files": 39,
+  "ext": {
+   ".cpp": 14,
+   ".h": 8,
+   "(none)": 4,
+   ".json": 4,
+   ".txt": 3,
+   ".yml": 1,
+   ".yaml": 1,
+   ".md": 1,
+   ".in": 1,
+   ".hpp": 1,
+   ".go": 1
+  }
+ },
+ {
+  "path": "TMessagesProj/jni/third_party/sqlite",
+  "sha": "57520227c95396ce39ba6ecaac8d475b78dd3964",
+  "files": 2290,
+  "ext": {
+   ".test": 1541,
+   ".c": 317,
+   ".tcl": 109,
+   ".java": 58,
+   ".h": 42,
+   ".js": 37,
+   ".md": 27,
+   ".html": 21,
+   ".txt": 18,
+   ".sql": 17,
+   "(none)": 16,
+   ".sh": 14
+  }
+ },
+ {
+  "path": "TMessagesProj/jni/mtproto-engine",
+  "sha": "0ba93d87ea300178ad8d2c0f6acdf636163d0000",
+  "files": 278,
+  "ext": {
+   ".rs": 216,
+   "(none)": 13,
+   ".md": 13,
+   ".toml": 12,
+   ".swift": 9,
+   ".lock": 3,
+   ".cpp": 2,
+   ".sh": 2,
+   ".der": 2,
+   ".dict": 2,
+   ".txt": 1,
+   ".h": 1
+  }
+ }
+]

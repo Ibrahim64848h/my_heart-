@@ -1,0 +1,4 @@
+arm64-v8a rustc=1.100.1 telegram=4a0740dc2a41-dirty crate=utilities-rs
+armeabi-v7a rustc=1.100.1 telegram=4a0740dc2a41-dirty crate=utilities-rs
+x86 rustc=1.100.1 telegram=4a0740dc2a41-dirty crate=utilities-rs
+x86_64 rustc=1.100.1 telegram=4a0740dc2a41-dirty crate=utilities-rs
